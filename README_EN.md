@@ -10,12 +10,11 @@ A Minecraft Forge / NeoForge speed HUD mod that displays your speed, gear, and a
 
 ## Supported Versions
 
-| Directory | Minecraft | Loader | Java |
-| --- | --- | --- | --- |
-| [forge-1.20.1](forge-1.20.1) | 1.20.1 | 47.x | 17 |
-| [forge-1.21.1](forge-1.21.1) | 1.21.1 | 52.x | 21 |
-| [neoforge-1.21.1](neoforge-1.21.1) | 1.21.1 | NeoForge 21.1.x | 21 |
-
+| Directory | Minecraft | Loader | Java | Newest version(Click to download) |
+| --- | --- | --- | --- | --- |
+| [forge-1.20.1](forge-1.20.1) | 1.20.1 | 47.x | 17 | [BetterSpeedHUD-1.2-forge-1.20.1.jar](https://github.com/WYH827/BetterSpeedHUD/releases/download/1.2/BetterSpeedHUD-1.2-forge-1.20.1.jar) |
+| [forge-1.21.1](forge-1.21.1) | 1.21.1 | 52.x | 21 | [BetterSpeedHUD-1.2.1-forge-1.21.1.jar](https://github.com/WYH827/BetterSpeedHUD/releases/download/1.2.1/BetterSpeedHUD-1.2.1-forge-1.21.1.jar) | 
+| [neoforge-1.21.1](neoforge-1.21.1) | 1.21.1 | NeoForge 21.1.x | 21 | [BetterSpeedHUD-1.2.1-neoforge-1.21.1.jar](https://github.com/WYH827/BetterSpeedHUD/releases/download/1.2.1/BetterSpeedHUD-1.2.1-neoforge-1.21.1.jar) |
 ## Features
 
 - **Real-time speed display**: Calculates speed based on the player's actual coordinate displacement (blocks/second × 72 to convert to km/h). Compatible with vanilla vehicles and modded vehicles such as MrCrayfish vehicles. Elytra gliding is also supported.
